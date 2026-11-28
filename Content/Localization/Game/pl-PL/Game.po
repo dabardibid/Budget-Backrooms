@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: budget-backrooms\n"
 "POT-Creation-Date: 2026-10-18 21:07\n"
-"PO-Revision-Date: 2026-10-20 07:39\n"
+"PO-Revision-Date: 2026-11-28 01:33\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -146,7 +146,7 @@ msgstr "Budget\r\n"
 #: /Game/Widgets/Animations/W_Safezone.W_Safezone_C:WidgetTree.TextBlock_1.Text
 msgctxt ",0CC0EA584CE4691B97BD4B81C5A6EEE8"
 msgid "Now entering..."
-msgstr "Wchodzenie do..."
+msgstr "Wkraczasz do..."
 
 #. Key:	0E5DE39F4FCB453AC020AAA0E32D0A9E
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:ExecuteUbergraph_W_MPInit [Script Bytecode]
@@ -181,7 +181,7 @@ msgstr "Ignoruj ostrzeżenie o zintegrowanej karcie graficznej przy uruchamianiu
 #: /Game/Widgets/W_LoadingScreen/W_Memerooms_Loading.W_Memerooms_Loading_C:WidgetTree.small_text.Text
 msgctxt ",11725C93458C388566C2158F453178A4"
 msgid "Now no-clipping to..."
-msgstr ""
+msgstr "Wpadanie przez tekstury do..."
 
 #. Key:	11F8752C4EC569899EC8649F20860474
 #. SourceLocation:	/Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.TextBlock_6.Text
@@ -216,7 +216,7 @@ msgstr "Coś tu nie gra..."
 #: /Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.Empty_TT.Text
 msgctxt ",16E3C5BF43E901CDC5231CAA8FAF5833"
 msgid "Find the no-clippable walls in Level 0 and complete through the sub-levels to enable this."
-msgstr ""
+msgstr "Znajdź no-clippowe ściany na poziomie 0, a następnie przejdź przez kolejne pod poziomy, aby odblokować tę możliwość."
 
 #. Key:	18091DCB4D286220E2E78894815EBE8E
 #. SourceLocation:	/Game/Widgets/W_Graphic_Menu/W_GraphicMenu.W_GraphicMenu_C:WidgetTree.TextBlock_15.Text
@@ -230,7 +230,7 @@ msgstr "Jakość Tekstur"
 #: /Game/Widgets/W_Errors/W_ConnLost.W_ConnLost_C:WidgetTree.TextBlock.Text
 msgctxt ",1999226F4332CB8FD39BAB8045D793E0"
 msgid "I'm sorry to interrupt you Elizabeth, but you have lost connection to the host or the host could've lost connection, maybe something else but this error message would look different."
-msgstr ""
+msgstr "Przepraszam, że ci przerywam, Elizabeth, ale utraciłaś połączenie z hostem – albo to host mógł stracić połączenie, być może chodzi o coś innego, ale w takim przypadku komunikat o błędzie wyglądałby inaczej."
 
 #. Key:	19C6EBEC4435FED9C7CAC3AB54DDCDF1
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(17).Subtitles.Text
@@ -270,7 +270,8 @@ msgstr "Brak kolejnych wiadomości."
 msgctxt ",1B06C0A4487BC5E56FEDA5AC4C1F499B"
 msgid "Video\r\n"
 "Settings"
-msgstr ""
+msgstr "Ustawienia\r\n"
+"Grafiki"
 
 #. Key:	1BE787BB47590C7B230A0B822C8A32C7
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnDrivErr.W_ConnDrivErr_C:WidgetTree.TextBlock_1.Text
@@ -398,7 +399,7 @@ msgstr "Masz"
 #: /Game/Widgets/W_Errors/W_ConnDrivErr.W_ConnDrivErr_C:WidgetTree.TextBlock_132.Text
 msgctxt ",2797205C48DBDE95D152BAB7EF46D7A5"
 msgid "Net Driver Error"
-msgstr ""
+msgstr "Błąd sterowników Net"
 
 #. Key:	280062164C6F59E411D6CAA313B3EDAA
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_3.Text
@@ -440,7 +441,7 @@ msgstr "Dziennik Zmian"
 #: /Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_3.Text
 msgctxt ",2BC16CBE4BF434AD53A4D09B75D02873"
 msgid "Selects the output display format, choosing between standard dynamic range (SDR) and various high dynamic range (HDR) configurations."
-msgstr ""
+msgstr "Wybiera format wyświetlania obrazu pozwala przełączać między standardowym zakresem dynamiki (SDR) a różnymi konfiguracjami szerokiego zakresu dynamiki (HDR)."
 
 #. Key:	2C04AEBC4A5F7BDDB59288AA2C4D4441
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(8).Subtitles.Text
@@ -454,7 +455,7 @@ msgstr "Mam nadzieję, że wszystko gra."
 #: /Game/Widgets/W_Screeensaver/W_Screensaver_InitDIal.W_Screensaver_InitDIal_C:WidgetTree.TextBlock.Text
 msgctxt ",2C27E3A34EF1DFC8FAB3F7A66D4619FE"
 msgid "Screensaver Mode will hide the Main Menu and make the Cutscene visible to the whole screen without obstructions."
-msgstr ""
+msgstr "Tryb wygaszacza ekranu ukryje menu główne i sprawi, że przerywniki filmowe będzie widoczny na całym ekranie, bez żadnych elementów zasłaniających obraz."
 
 #. Key:	2C6F04E64FE815956A96A985A97E6874
 #. SourceLocation:	/Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:Set MOTD [Script Bytecode]
@@ -477,7 +478,7 @@ msgstr "Głośność Główna"
 #: /Game/Widgets/Multiplayer/WB_ServerList.WB_ServerList_C:WidgetTree.TextBlock_196.Text
 msgctxt ",2DB0BA86444A796C5EDDFE802EDBEE5A"
 msgid "Sessions List"
-msgstr ""
+msgstr "Lista Sesji"
 
 #. Key:	2F1C9FEB4EB96B6D38E6C8B3077A4C29
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(12).Subtitles.Text
@@ -505,14 +506,14 @@ msgstr "A więc, po pierwsze to mamy wrażenie, że pokój socjalny ożył."
 #: /Game/Widgets/Warnings/W_NightlyLocked.W_NightlyLocked_C:WidgetTree.TextBlock.Text
 msgctxt ",32C6E59041060B90678371888594BB50"
 msgid "Nightly builds have been technically disabled, new update coming soon, please switch to normal branch and wait patiently :)"
-msgstr ""
+msgstr "Wersja nightly została technicznie wyłączone, wkrótce pojawi się nowa aktualizacja. Prosimy o przejście na standardową wersję (branch) i czekać cierpliwe :)"
 
 #. Key:	347E1C8F4664E08C76956695B4D0D7E2
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_0.Text
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_0.Text
 msgctxt ",347E1C8F4664E08C76956695B4D0D7E2"
 msgid "Join session"
-msgstr ""
+msgstr "Dołącz do sesji"
 
 #. Key:	34CF8B3946D39E4BF4D31283A09C40FC
 #. SourceLocation:	/Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:ExecuteUbergraph_W_PowerWarn [Script Bytecode]
@@ -533,7 +534,7 @@ msgstr "Tip: Unikaj używania latarki blisko uśmiechów, denerwujesz je."
 #: /Game/Widgets/W_Graphic_Menu/W_GraphicMenu.W_GraphicMenu_C:WidgetTree.fsr_warn.Text
 msgctxt ",353340D64CB689BB3301CCA38FFFE543"
 msgid "Option disabled, please set \"Anti-Aliasing\" to Low or better."
-msgstr ""
+msgstr "Opcja wyłączona ustaw \"Anti-Aliasing\" na Low lub wyższy."
 
 #. Key:	35D2913A43EC7C20C9AB329DD1532965
 #. SourceLocation:	/Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:ExecuteUbergraph_W_PowerWarn [Script Bytecode]
@@ -657,7 +658,15 @@ msgid "Budget Backrooms is now able to collect anonymized telemetry data of your
 "A new session token is generated when this option is enabled and at game startup.\r\n"
 "\r\n"
 "For any concerns or questions, contact me at dabardev@dabar.dev or dabardibid@proton.me"
-msgstr ""
+msgstr "Budget Backrooms może teraz zbierać anonimowe dane telemetryczne dotyczące Twojej pozycji na eksplorowanych poziomach. Dane te służą do generowania map cieplnych, które pokazują najczęściej przemierzane obszary i trasy na mapie.\r\n"
+"\r\n"
+"Co wysyła gra:\r\n"
+"- Twoje SteamID, aby wygenerować zahaszowany token sesji. Twój SteamID NIE jest nigdzie przechowywany. Token sesji nie pozwala ustalić Twojej tożsamości, więc na podstawie przesyłanych danych o pozycji nie można Cię zidentyfikować.\r\n"
+"- Dane o Twojej pozycji w świecie gry, przesyłane co 60 sekund.\r\n"
+"\r\n"
+"Nowy token sesji jest generowany po włączeniu tej opcji oraz przy każdym uruchomieniu gry.\r\n"
+"\r\n"
+"W razie wątpliwości lub pytań skontaktuj się ze mną pod adresem dabardev@dabar.dev lub dabardibid@proton.me."
 
 #. Key:	4162F7AF43EB38C10CDA7F95FF187490
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(9).Subtitles.Text
@@ -685,7 +694,7 @@ msgstr "Ko-Fi Donator"
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock.Text
 msgctxt ",468C326A40800B62B9DD04BCB763B0C3"
 msgid "Host session"
-msgstr ""
+msgstr "Hostuj Sesje"
 
 #. Key:	471A60DE41367DBE6A3E0CB811AE38F1
 #. SourceLocation:	/Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:WidgetTree.b_mp_text.Text
@@ -699,14 +708,14 @@ msgstr "Multiplayer"
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 msgctxt ",4893565141F7BA406D963D864F812BBF"
 msgid "You can switch to 'nightly-dev' branch for a more in-dev experience!"
-msgstr ""
+msgstr "Możesz przełączyć się na wersje 'nightly-dev'  aby uzyskać dostęp do wersji będącej w fazie intensywnego rozwoju!"
 
 #. Key:	4899D7684FEBC4D531D376B5C0F554F4
 #. SourceLocation:	/Game/Widgets/Warnings/W_NightlyLocked.W_NightlyLocked_C:ExecuteUbergraph_W_NightlyLocked [Script Bytecode]
 #: /Game/Widgets/Warnings/W_NightlyLocked.W_NightlyLocked_C:ExecuteUbergraph_W_NightlyLocked [Script Bytecode]
 msgctxt ",4899D7684FEBC4D531D376B5C0F554F4"
 msgid "Cringe"
-msgstr ""
+msgstr "Cringe"
 
 #. Key:	48C844644A16D45A8BBD65995C133D37
 #. SourceLocation:	/Game/Widgets/W_Tooltips/W_TT_Streamer.W_TT_Streamer_C:WidgetTree.te.Text
@@ -741,14 +750,14 @@ msgstr "Osiągnięcia"
 #: /Game/Audio/ammo_pickup.ammo_pickup.Subtitles(0).Subtitles.Text
 msgctxt ",4A8D30B644AFEA682B9FFEA4C760C3C1"
 msgid "[placeholder pickup sound]"
-msgstr ""
+msgstr "[Tymczasowy dźwiek podnoszenia]"
 
 #. Key:	4C2630C442E7D19F78D08BB3E8A4ACDC
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:ExecuteUbergraph_W_ConfirmLeave [Script Bytecode]
 #: /Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:ExecuteUbergraph_W_ConfirmLeave [Script Bytecode]
 msgctxt ",4C2630C442E7D19F78D08BB3E8A4ACDC"
 msgid "Wait ({1})"
-msgstr ""
+msgstr "Czekaj ({1})"
 
 #. Key:	4C531DE34C0FF0DE9657D1B964C26A36
 #. SourceLocation:	/Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:ExecuteUbergraph_W_PowerWarn [Script Bytecode]
@@ -839,14 +848,15 @@ msgstr "Dzień dobry, szefie."
 #: /Game/Widgets/Warnings/W_NightlyLocked.W_NightlyLocked_C:ExecuteUbergraph_W_NightlyLocked [Script Bytecode]
 msgctxt ",5617C3D840B7E7A4339C68A31470BDAB"
 msgid "Wait ({1})"
-msgstr ""
+msgstr "Czekaj ({1})"
 
 #. Key:	56CC942F4E5CC98507254BA16A7C7979
 #. SourceLocation:	/Game/Widgets/W_Credits/W_Credits_Memerooms.W_Credits_Memerooms_C:WidgetTree.TextBlock_3.Text
 #: /Game/Widgets/W_Credits/W_Credits_Memerooms.W_Credits_Memerooms_C:WidgetTree.TextBlock_3.Text
 msgctxt ",56CC942F4E5CC98507254BA16A7C7979"
 msgid "Lory Games - Integrating Memerooms in Lory's Modpack [github.com/lorenzohappy19] before me"
-msgstr ""
+msgstr "Netstats niedostępne.\r\n"
+"Wygląda na to, że to Ty  jesteś hostem"
 
 #. Key:	574F69D44E9FC786CD40A29F92F48422
 #. SourceLocation:	/Game/Widgets/W_Restarting.W_Restarting_C:WidgetTree.TextBlock_0.Text
@@ -909,7 +919,7 @@ msgstr "2,5 (Domyślnie)"
 #: /Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock_1.Text
 msgctxt ",5E4CE86947F5CC412156D5A61442541A"
 msgid "I am aware of that, and I still want to play this gamemode, despite the circumstances."
-msgstr ""
+msgstr "Zdaję sobie z tego sprawę, a mimo to chcę zagrać w ten tryb gry."
 
 #. Key:	5F28DDE1471B402C037A10B341E9CFF9
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
@@ -925,7 +935,7 @@ msgstr "Wiedziałeś, że\r\n"
 #: /Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_2.Text
 msgctxt ",5F5289C645CF4F7681762B814A116420"
 msgid "Output Display Format"
-msgstr ""
+msgstr "Format wyświetlania obrazu."
 
 #. Key:	5FF47DD84FFB12FE1CD2C991B3A7BF62
 #. SourceLocation:	/Game/Widgets/W_HUDRun.W_HUDRun_C:GetText_0 [Script Bytecode]
@@ -933,7 +943,8 @@ msgstr ""
 msgctxt ",5FF47DD84FFB12FE1CD2C991B3A7BF62"
 msgid "{sec}s Grace time\r\n"
 "Run with Shift"
-msgstr ""
+msgstr "{sec}s Czas ochronny\r\n"
+"Biegnij trzymając Shift"
 
 #. Key:	6092D65B44718B2AF96A1A8C295D5C5E
 #. SourceLocation:	/Game/Audio/jammed.jammed.Subtitles(0).Subtitles.Text
@@ -954,7 +965,7 @@ msgstr "Możesz wyjść z gry klikając ALT+F4."
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:WidgetTree.tester.ToolTipText
 msgctxt ",6311957F48691744B246F28A00DC570A"
 msgid "Had Early Access to Multiplayer while it was in the works"
-msgstr ""
+msgstr "Miał wcześniejszy dostęp do trybu wieloosobowego w trakcie jego tworzenia"
 
 #. Key:	63233EF042AA0A196BF745B5CA6DFC10
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(7).Subtitles.Text
@@ -968,14 +979,14 @@ msgstr "Zostawiłem swoją kartę dostępu w jednym z tych pokoi..."
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_5.Text
 msgctxt ",63295C394479C9CC0CD2C8A12C76B1E3"
 msgid "This game is NOT a 1:1 representation of the Backrooms Wiki, like any other Backrooms game, this game has it's own downsides and upsides. It's up to you to enjoy it."
-msgstr ""
+msgstr "Ta gra NIE jest wiernym odwzorowaniem wiki Backrooms 1:1. Jak każda inna gra o Backrooms, ma swoje wady i zalety. To od Ciebie zależy, czy będziesz czerpać z niej przyjemność."
 
 #. Key:	649E7FCC4144988064D51CA1DD380674
 #. SourceLocation:	/Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:ExecuteUbergraph_W_OptionalSurvey [Script Bytecode]
 #: /Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:ExecuteUbergraph_W_OptionalSurvey [Script Bytecode]
 msgctxt ",649E7FCC4144988064D51CA1DD380674"
 msgid "Nah, another time"
-msgstr ""
+msgstr "Meh, następnym razem"
 
 #. Key:	66CA23354EB16F549F90CCA7B5468772
 #. SourceLocation:	/Game/Widgets/W_Banner.W_Banner_C:ExecuteUbergraph_W_Banner [Script Bytecode]
@@ -989,14 +1000,14 @@ msgstr "Restartowanie, żeby wprowadzić zmiany;"
 #: /Game/Widgets/Warnings/W_NightlyWarn.W_NightlyWarn_C:ExecuteUbergraph_W_NightlyWarn [Script Bytecode]
 msgctxt ",687BDE734B3294204F6EB994F858501B"
 msgid "Wait ({1})"
-msgstr ""
+msgstr "Czekaj{1}"
 
 #. Key:	6A268743483FA7777E8CA4891CC33C12
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_Badges.W_Badges_C:WidgetTree.lor.ToolTipText
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:WidgetTree.lor.ToolTipText
 msgctxt ",6A268743483FA7777E8CA4891CC33C12"
 msgid "The True Lory Games"
-msgstr ""
+msgstr "The True Lory Games"
 
 #. Key:	6A5895C94975E4273745409B88CE53D8
 #. SourceLocation:	/Game/Widgets/Animations/W_LVRunAnim.W_LVRunAnim_C:WidgetTree.TextBlock_4.Text
@@ -1013,7 +1024,10 @@ msgid "Product is not genuine\r\n"
 "Go to Settings to activate cmOS.\r\n"
 "\r\n"
 "v0.0.3 | Non-Enterprise Edition"
-msgstr ""
+msgstr "Produkt nie jest oryginalny\r\n"
+"Przejdź do Ustawień, aby aktywować cmOS.\r\n"
+"\r\n"
+"v0.0.3 | Wersja niekorporacyjna"
 
 #. Key:	6C3D2BAE460E633E4FE260AE026D0418
 #. SourceLocation:	/Game/Widgets/W_CrosshairHint.W_CrosshairHint_C:Get_keycardshit_Text_0 [Script Bytecode]
@@ -1034,7 +1048,7 @@ msgstr "Poczytalność"
 #: /Game/Widgets/W_Banner.W_Banner_C:WidgetTree.TextBlock_83.Text
 msgctxt ",6DADD71043D15F4EE6D321B8E20EBF96"
 msgid "Restart here"
-msgstr ""
+msgstr "Restartuj tutaj"
 
 #. Key:	6DBAF3F647996966C7B8E5BDBDDC097C
 #. SourceLocation:	/Game/Widgets/W_Respawn/W_Respawn.W_Respawn_C:WidgetTree.TextBlock.Text
@@ -1070,7 +1084,8 @@ msgstr "[Jest zamknięte]"
 msgctxt ",7407BED84FAEBD67F6915E8C537807B5"
 msgid "Checking devices... OK!\r\n"
 "Restoring session... INITIALIZING..."
-msgstr ""
+msgstr "Sprawdzanie urządzeń... OK!\r\n"
+"Przywracanie sesji... "
 
 #. Key:	74E49D71451A5748AABAC985FDCC1476
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.W_RebindEntry_2.ActionLabel
@@ -1104,7 +1119,7 @@ msgstr "jedną"
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.download_text.Text
 msgctxt ",776CCCB9468E9C4AD3026A9C40A7C341"
 msgid "Client out-of-date. Check your Steam client for any possible updates to Budget Backrooms."
-msgstr ""
+msgstr "Klient gry jest nieaktualny. Sprawdź na Steamie, czy są dostępne aktualizacje gry Budget Backrooms."
 
 #. Key:	77D4F8C940763200D2D66487E2AF044B
 #. SourceLocation:	/Game/Widgets/W_BBNetInfo.W_BBNetInfo_C:WidgetTree.TextBlock_0.Text
@@ -1112,7 +1127,8 @@ msgstr ""
 msgctxt ",77D4F8C940763200D2D66487E2AF044B"
 msgid "Netstats unavailable.\r\n"
 "You're most likely a host."
-msgstr ""
+msgstr "Netstats niedostępne.\r\n"
+"Wygląda na to, że to Ty jesteś hostem."
 
 #. Key:	7807521646256AFEFF78D098D8CB4091
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(1).Subtitles.Text
@@ -1126,7 +1142,7 @@ msgstr "jedną"
 #: /Game/Widgets/W_RebindKeys/W_RebindEntry.W_RebindEntry_C:WidgetTree.clear.ToolTipText
 msgctxt ",784F3A824638F585EA4A74AFFD1373A1"
 msgid "Restore to default for this bind"
-msgstr ""
+msgstr "Przywróć do domyślnego dla tego binda"
 
 #. Key:	78A0E87942FE9F1514EB1E8434F5F3C5
 #. SourceLocation:	/Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_5.Text
@@ -1170,7 +1186,7 @@ msgstr "level 5"
 #: /Game/Widgets/W_HUD.W_HUD_C:Ver [Script Bytecode]
 msgctxt ",7B63012E4FDAC92B101D7CA7E76DC20E"
 msgid "(nightly build, based on future {0})"
-msgstr ""
+msgstr "(wersja nightly, oparta na przyszłej wersji {0})"
 
 #. Key:	7C91C4F045818540F1F5A2B8069F353A
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(15).Subtitles.Text
@@ -1198,7 +1214,7 @@ msgstr "Odśwież"
 #: /Game/Widgets/W_CrosshairHint.W_CrosshairHint_C:Get_keycardshit_Text_0 [Script Bytecode]
 msgctxt ",7D9E996D4A7D8ACAFB789D8C280081F1"
 msgid "[This door needs to be unlocked from the Security Room]"
-msgstr ""
+msgstr "[Te drzwi można odblokować tylko z pomieszczenia ochrony]"
 
 #. Key:	7E1ADCD548C9324BC2CA69BD1476F3AE
 #. SourceLocation:	/Game/Widgets/Animations/W_Safezone.W_Safezone_C:WidgetTree.TextBlock.Text
@@ -1310,7 +1326,7 @@ msgstr "Ok"
 #: /Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:OutdatedBuild [Script Bytecode]
 msgctxt ",87A4B6F74F63C260834A2A8AC3EF1058"
 msgid "running on commit [{0}]"
-msgstr ""
+msgstr "running on commit [{0}]"
 
 #. Key:	88484C8D444A7F816590F6AB2E582FA8
 #. SourceLocation:	/Game/Widgets/W_Tooltips/W_TT_External.W_TT_External_C:WidgetTree.TextBlock_1.Text
@@ -1318,7 +1334,8 @@ msgstr ""
 msgctxt ",88484C8D444A7F816590F6AB2E582FA8"
 msgid "This will open a link\r\n"
 "in your default browser."
-msgstr ""
+msgstr "To otworzy link\r\n"
+"w twojej  domyślnej przeglądarce."
 
 #. Key:	88C24F834803C9160210F5A24072D42C
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(7).Subtitles.Text
@@ -1332,7 +1349,7 @@ msgstr "\"Będziemy aktualizować komputery w nocy, więc jeżeli twój będzie 
 #: /Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.pause_icon.ToolTipText
 msgctxt ",892CF167411347302BB99F8D36BD93A1"
 msgid "kind of pause icon"
-msgstr ""
+msgstr "Coś w rodzaju ikony pauzy"
 
 #. Key:	8937878845D1C792DABAD7B72A06313B
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_114.Text
@@ -1346,14 +1363,14 @@ msgstr "Wznów z...?"
 #: /Game/Widgets/Multiplayer/WB_Badge.WB_Badge_C:WidgetTree.lor.ToolTipText
 msgctxt ",89A2D34A49B50F5E165B949278F378FD"
 msgid "The True Lory Games"
-msgstr ""
+msgstr "The True Lory Games"
 
 #. Key:	89A65EA74C6D7EBBEA7D5AAEF97A71C0
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnTravErr.W_ConnTravErr_C:WidgetTree.TextBlock_132.Text
 #: /Game/Widgets/W_Errors/W_ConnTravErr.W_ConnTravErr_C:WidgetTree.TextBlock_132.Text
 msgctxt ",89A65EA74C6D7EBBEA7D5AAEF97A71C0"
 msgid "Travel Failure"
-msgstr ""
+msgstr "Niepowodzenie przejścia"
 
 #. Key:	8A1805F244823065D55E4A885ABBB90E
 #. SourceLocation:	/Game/Widgets/Warnings/W_ExperLevel.W_ExperLevel_C:WidgetTree.TextBlock_1.Text
@@ -1388,7 +1405,7 @@ msgstr "Super."
 #: /Game/Widgets/Warnings/W_ControllerWarn.W_ControllerWarn_C:WidgetTree.TextBlock.Text
 msgctxt ",8E5797074539148476C001B7AC88E791"
 msgid "Looks like you have a controller conencted (or probably just a bug), the support is halfway done, some UI Elements may not work / be bugged. Sensitivity is still WIP so it's gonna be slow to turn the camera."
-msgstr ""
+msgstr "Wygląda na to, że masz podłączony kontroler (albo to po prostu błąd). Obsługa kontrolerów jest dopiero w połowie gotowa, więc niektóre elementy interfejsu mogą nie działać lub działać nieprawidłowo. Czułość sterowania jest nadal w trakcie opracowywania, dlatego obracanie kamery będzie powolne."
 
 #. Key:	905364A14453589E21DC52B3AE6A2C49
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(26).Subtitles.Text
@@ -1441,14 +1458,14 @@ msgstr "Tryb Wygaszania Ekranu"
 #: /Game/Widgets/W_Credits/W_Credits_Memerooms.W_Credits_Memerooms_C:WidgetTree.TextBlock_2.Text
 msgctxt ",94AA793E42A87A598920CE8DE1E3DAA4"
 msgid "Development"
-msgstr ""
+msgstr "Development"
 
 #. Key:	94E56E2B454F34F2F4E8D3BB3DA60834
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_4.Text
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_4.Text
 msgctxt ",94E56E2B454F34F2F4E8D3BB3DA60834"
 msgid "This game uses binaural audio, it's recommended to play with headphones or speakers that support stereo audio channels."
-msgstr ""
+msgstr "Ta gra wykorzystuje dźwięk binauralny. Zaleca się grę w słuchawkach lub korzystanie z głośników obsługujących dźwięk stereo."
 
 #. Key:	95CD8F5948B895FFFFD3AEAD41A45930
 #. SourceLocation:	/Game/Widgets/Warnings/W_GraphicsConflict.W_GraphicsConflict_C:WidgetTree.TextBlock_132.Text
@@ -1476,28 +1493,28 @@ msgstr "Nie powinno zająć Ci to dużo czasu to dużo czasu."
 #: /Game/Widgets/Warnings/W_ControllerWarn.W_ControllerWarn_C:WidgetTree.TextBlock_132.Text
 msgctxt ",97494E14468916A014D0CAA273B40A35"
 msgid "Nuh-uh"
-msgstr ""
+msgstr "Nuh-uh"
 
 #. Key:	9828611049827FEB20CB07812F6DD7A2
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_Badges.W_Badges_C:ExecuteUbergraph_W_Badges [Script Bytecode]
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:ExecuteUbergraph_W_Badges [Script Bytecode]
 msgctxt ",9828611049827FEB20CB07812F6DD7A2"
 msgid "The True Lory Games"
-msgstr ""
+msgstr "The True Lory Games"
 
 #. Key:	9B531D5147655B1A0FDA8D8C3C6220FC
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_0.Text
 #: /Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_0.Text
 msgctxt ",9B531D5147655B1A0FDA8D8C3C6220FC"
 msgid "developer's note: i know they might look ugly, controller icons are to be replaced soon, i wanted to get the functionality done asap"
-msgstr ""
+msgstr "Uwaga od twórcy: Wiem, że mogą wyglądać brzydko. Ikony kontrolera zostaną wkrótce zmienione. Zależało mi na jak najszybszym ukończeniu funkcjonalności."
 
 #. Key:	9C10BFE74F385110FD3AA5ADD0BFFF1E
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnLost.W_ConnLost_C:WidgetTree.TextBlock_132.Text
 #: /Game/Widgets/W_Errors/W_ConnLost.W_ConnLost_C:WidgetTree.TextBlock_132.Text
 msgctxt ",9C10BFE74F385110FD3AA5ADD0BFFF1E"
 msgid "Connection terminated"
-msgstr ""
+msgstr "Połączenie przerwane"
 
 #. Key:	9C7F59594CCC4A46ED3CE8B6DE1123FA
 #. SourceLocation:	/Game/Widgets/W_Saves/W_SaveWipe.W_SaveWipe_C:WidgetTree.TextBlock_1.Text
@@ -1511,14 +1528,14 @@ msgstr "Tak, chcę usunąć zapis gry"
 #: /Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.TextBlock_2.Text
 msgctxt ",9C8084274E887FD1F2556E97CF7511A1"
 msgid "Sub-Level \"You Cheated\""
-msgstr ""
+msgstr "Pod poziom \"Oszukałeś\""
 
 #. Key:	9CB931314DB294873FBCB089BA943056
 #. SourceLocation:	/Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_4.Text
 #: /Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_4.Text
 msgctxt ",9CB931314DB294873FBCB089BA943056"
 msgid "Defines the color gamut for the output display, allowing selection between standard and wide color ranges for different display standards."
-msgstr ""
+msgstr "Określa przestrzeń barwną dla wyświetlacza wyjściowego, umożliwiając wybór pomiędzy standardowym a szerokim zakresem kolorów, stosownie do różnych standardów wyświetlania."
 
 #. Key:	9CDD7A4449A833FFCEC97CB46EFC6FDF
 #. SourceLocation:	/Game/Widgets/W_Saves/W_SaveWipe.W_SaveWipe_C:WidgetTree.TextBlock_132.Text
@@ -1623,7 +1640,7 @@ msgstr "Status na Discord"
 #: /Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_5.Text
 msgctxt ",AA07791B47002C74719FFC9B5666A5E3"
 msgid "Output Color Gamut"
-msgstr ""
+msgstr "Przestrzeń barw na wyjściu"
 
 #. Key:	ACE7A09943384A3ED43C87B14F331C7C
 #. SourceLocation:	/Game/Widgets/W_CornerReminder/W_CornerReminder.W_CornerReminder_C:WidgetTree.TextBlock_1.Text
@@ -1667,7 +1684,7 @@ msgstr "Możesz podnieść\r\n"
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.lan_text.Text
 msgctxt ",AFDDD1E64D3A7F5B5AFF47B18BAC5CFE"
 msgid "Running in Offline Mode, you can only play and host local sessions on the same (local) network as yours. A proper Steam connection could not be made, and you've been switched to this mode as a fallback."
-msgstr ""
+msgstr "Uruchomiono w trybie offline. Możesz grać i tworzyć sesje lokalne tylko w ramach tej samej sieci (LAN). Nie udało się nawiązać prawidłowego połączenia ze Steamem, dlatego automatycznie przełączono Cię w ten tryb"
 
 #. Key:	B1D300AB40019134BF7E4DBA937A9F59
 #. SourceLocation:	/Game/Widgets/W_CrosshairHint.W_CrosshairHint_C:Get_keycardshit_Text_0 [Script Bytecode]
@@ -1695,21 +1712,21 @@ msgstr "Ok"
 #: /Game/Widgets/W_Respawn/W_Respawn.W_Respawn_C:ExecuteUbergraph_W_Respawn [Script Bytecode]
 msgctxt ",B4FBA8D94D28B0306D449EA6C5B8AE88"
 msgid "Skill Issue"
-msgstr ""
+msgstr "Skill Issue"
 
 #. Key:	B4FBD559491E45565B8590A8A74387D4
 #. SourceLocation:	/Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.TextBlock_1.Text
 msgctxt ",B4FBD559491E45565B8590A8A74387D4"
 msgid "Sub-Level \"Before This Game Existed\""
-msgstr ""
+msgstr "Pod poziom \"Zanim ta gra istniała\""
 
 #. Key:	B54B0E9D4B007A5579F6E2A47F5381E4
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_2.Text
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_2.Text
 msgctxt ",B54B0E9D4B007A5579F6E2A47F5381E4"
 msgid "This game contains flashing lights, glitch effecs and such, if you have photosensitive epilepsy, it is not recommended to play this game."
-msgstr ""
+msgstr "Gra zawiera migające światła, efekty typu „glitch” i tym podobne elementy; osobom z padaczką światłoczułą nie zaleca się grania w ten tytuł."
 
 #. Key:	B86A83AC4E4C28AB09ED7A91454C4705
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(15).Subtitles.Text
@@ -1751,7 +1768,7 @@ msgstr "Dołącz do sesji"
 #: /Game/Widgets/W_Respawn/W_Respawn_LV0.W_Respawn_LV0_C:ExecuteUbergraph_W_Respawn_LV0 [Script Bytecode]
 msgctxt ",BC2EB9834EB7C5AB2DF289B480A73A2D"
 msgid "skill issue"
-msgstr ""
+msgstr "Skill Issue"
 
 #. Key:	BC66E6484FE66168C591E49F858ABD5C
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
@@ -1772,7 +1789,7 @@ msgstr "Czekaj!"
 #: /Game/Widgets/Multiplayer/WB_ServerListEntry.WB_ServerListEntry_C:WidgetTree.TextBlock_93.Text
 msgctxt ",BCC9987F4922A6131BACB5BF678327C3"
 msgid "Join Session"
-msgstr ""
+msgstr "Dołącz do sesji"
 
 #. Key:	BCCA07FA4AFECB20673F7380025B5AED
 #. SourceLocation:	/Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_6.Text
@@ -1787,14 +1804,14 @@ msgstr "Pomiń ekran z ostrzeżeniem"
 msgctxt ",BCEA7DCC4F92FF08105115B93B36C548"
 msgid "Audio\r\n"
 "Settings"
-msgstr ""
+msgstr "Ustawienia Audio"
 
 #. Key:	BD09C2214882692122BFD793442C866D
 #. SourceLocation:	/Game/Widgets/Animations/W_FakeAccountSave.W_FakeAccountSave_C:ExecuteUbergraph_W_FakeAccountSave [Script Bytecode]
 #: /Game/Widgets/Animations/W_FakeAccountSave.W_FakeAccountSave_C:ExecuteUbergraph_W_FakeAccountSave [Script Bytecode]
 msgctxt ",BD09C2214882692122BFD793442C866D"
 msgid "Welcome back, {1}"
-msgstr ""
+msgstr "Witaj ponownie{1}"
 
 #. Key:	BD0F5851439767F0F067CA855E88F863
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(21).Subtitles.Text
@@ -1808,21 +1825,21 @@ msgstr "Mam nadzieję, że znajdę jakieś sensowne wytłumaczenie, ale szczerze
 #: /Game/Widgets/W_Errors/W_ConnTravErr.W_ConnTravErr_C:WidgetTree.TextBlock.Text
 msgctxt ",BDC83823493637856C2A7EB9ACEC72FE"
 msgid "There was an error trying to travel to the specified map, the connection has been interrupted and you need to create a new session, or rejoin it."
-msgstr ""
+msgstr "Wystąpił błąd podczas próby przejścia na wybraną mapę. Połączenie zostało przerwane, musisz utworzyć nową sesję lub dołączyć do niej ponownie."
 
 #. Key:	BDE75CCF45DF172D3B363DBD32E31357
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 msgctxt ",BDE75CCF45DF172D3B363DBD32E31357"
 msgid "This game is unfinished, and may be discontinued."
-msgstr ""
+msgstr "Ta gra nie jest ukończona i jej rozwój może zostać porzucony."
 
 #. Key:	BE09F5204D20A928785C63AC0947E6D3
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnDrivErr.W_ConnDrivErr_C:WidgetTree.TextBlock.Text
 #: /Game/Widgets/W_Errors/W_ConnDrivErr.W_ConnDrivErr_C:WidgetTree.TextBlock.Text
 msgctxt ",BE09F5204D20A928785C63AC0947E6D3"
 msgid "There was an error binding the Net Driver, this usually happens due to SteamSockets (on the code side), please take a screenshot of this, and send it to the dev, along with a log file (usually located inside the game folder at (...\\BudgetBackrooms\\Saved\\Logs)"
-msgstr ""
+msgstr "Wystąpił błąd podczas wiązania sterownika sieciowego (Net Driver) zazwyczaj jest to spowodowane przez SteamSockets (po stronie kodu). Prosimy zrobić zrzut ekranu tej wiadomości i przesłać go deweloperowi wraz z plikiem logów (znajdziesz go w folderze z grą pod adresem: ...\\BudgetBackrooms\\Saved\\Logs)."
 
 #. Key:	BE45127944D0DAD31E6A1F93A17213BE
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(8).Subtitles.Text
@@ -1943,7 +1960,7 @@ msgstr "Przytrzymaj C żeby przybliżyć"
 #: /Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_6.Text
 msgctxt ",C702A9464256B677C365949F9B704BEA"
 msgid "If HDR appears washed out, ensure it’s manually enabled in your operating system, or adjust the calibration settings below to match your monitor's colors accurately."
-msgstr ""
+msgstr "Jeśli obraz HDR wygląda na wyblakły, upewnij się, że jest włączony w systemie operacyjnym, lub dostosuj poniższe ustawienia kalibracji, aby dopasować kolory do swojego monitora."
 
 #. Key:	C730DC634CD927406FCFCC9E65380406
 #. SourceLocation:	/Game/Widgets/W_Respawn/W_Respawn.W_Respawn_C:WidgetTree.Tip.Text
@@ -1964,7 +1981,7 @@ msgstr "Po prostu..."
 #: /Game/Widgets/Multiplayer/W_JoinSession.W_JoinSession_C:WidgetTree.TextBlock.Text
 msgctxt ",C74A162A46CE94F54CD3F48867E393A5"
 msgid "Using the refined networking of Budget Backrooms, you can now join sessions. Isn't that an achievement in the Gaming Industry?!"
-msgstr ""
+msgstr "Dzięki ulepszonemu kodowi sieciowemu w Budget Backrooms możesz teraz dołączać do sesji. Czy to nie jest przełomowe osiągnięcie w branży gier?!"
 
 #. Key:	C8FDFB4E47929EB174675D8F9623C62E
 #. SourceLocation:	/Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_9.Text
@@ -1992,7 +2009,7 @@ msgstr "Spójrz za siebie"
 #: /Game/Widgets/W_Errors/W_ClientBadver.W_ClientBadVer_C:WidgetTree.TextBlock.Text
 msgctxt ",CB89494C411C53F299689D86AAE86C31"
 msgid "You are running an older build of Budget Backrooms compared to the host and a connection could not be established. Are you on the right branch? Did you verify game integrity? Please check your game version."
-msgstr ""
+msgstr "Twoja wersja Budget Backrooms jest starsza niż wersja hosta – połączenie nie powiodło się. Czy masz wybraną dobrą gałąź (branch) i zweryfikowane pliki gry? Sprawdź wersję gry."
 
 #. Key:	CD68D39E4585B1B005DD54A2BF73B23E
 #. SourceLocation:	/Game/Widgets/W_Saves/W_SaveMigrationNew.W_SaveMigrationNew_C:WidgetTree.TextBlock.Text
@@ -2001,7 +2018,9 @@ msgctxt ",CD68D39E4585B1B005DD54A2BF73B23E"
 msgid "Due to internal changes starting 0.0.18 Alpha and later, the older formats used in 0.0.17 and prior are no longer supported to further ease development of the game and compensate for past mistakes made by the developer while making this game.\r\n"
 "\r\n"
 "Your existing savedata has been automatically migrated to the new format. Not everything might have been moved over due to internal restructuring. Achievements are not migrated. Should you have issues in game, please try proceeding with a save reset under Settings -> General Settings"
-msgstr ""
+msgstr "Z uwagi na zmiany w kodzie od wersji 0.0.18 Alpha, starsze formaty zapisu z wersji 0.0.17 i wcześniejszych nie są już obsługiwane pozwoli to usprawnić prace nad grą i naprawić moje dawne błędy.\r\n"
+"\r\n"
+"Twoje stany gry zostały automatycznie przekonwertowane na nowy format. Przez przebudowę systemu nie wszystko mogło przenieść się poprawnie. Osiągnięcia nie zostały przeniesione. Jeśli napotkasz problemy, spróbuj zresetować zapis w: Ustawienia -> Ustawienia ogólne."
 
 #. Key:	CDE46AA4452AAD65BCC94785448BD1CA
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock.Text
@@ -2012,7 +2031,11 @@ msgid "This version of Multiplayer is temporarily not meant for consumer use, in
 "You are able to invite friends but what you're getting is just the barebones of Multiplayer without any sugar-coating. Many bugs to be expected.\r\n"
 "\r\n"
 "I am not responsible for any hacking, doxxing, IP Leaks and so on, I am trying my best."
-msgstr ""
+msgstr "Ta wersja multi nie jest jeszcze gotowa dla graczy krótko mówiąc: nie jest ukończona, zresztą tak jak cała gra.\r\n"
+"\r\n"
+"Da radę zapraszać znajomych, ale dostajecie samą podstawę multi bez owijania w bawełnę. Spodziewajcie się masy błędów.\r\n"
+"\r\n"
+"Nie odpowiadam za żadne hakowanie, doxing, wycieki adresów IP itp. Staram się, jak mogę."
 
 #. Key:	CE1C6C3D46989FC7360AE2A1265F0755
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:WidgetTree.TextBlock_0.Text
@@ -2047,7 +2070,7 @@ msgstr "A po drugie..."
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:ExecuteUbergraph_W_Badges [Script Bytecode]
 msgctxt ",D12610E44B9281594DAB4AA3A56BD18B"
 msgid "Had Early Access to Multiplayer while it was in the works"
-msgstr ""
+msgstr "Miał wcześniejszy dostęp do trybu wieloosobowego w trakcie jego tworzenia"
 
 #. Key:	D198A3D24DB814EC86FA02ABEFD81F0B
 #. SourceLocation:	/Game/Widgets/W_Tooltips/W_TT_DelSavedMap.W_TT_DelSavedMap_C:WidgetTree.TextBlock_0.Text
@@ -2089,7 +2112,7 @@ msgstr "Ta gra została stworzona na małym budżecie."
 #: /Game/Audio/jake_lele2.jake_lele2.Subtitles(28).Subtitles.Text
 msgctxt ",D40830F344FFDDE2D0C15AB1D9222298"
 msgid "We're gonna get back to sorting out the computer situation now, as leaving that unfixed-"
-msgstr ""
+msgstr "Dobra, wracamy do załatwiania tego kompa, bo zostawienie go tak–"
 
 #. Key:	D49D2A30423FB0B6B955BB9E8A48D4D5
 #. SourceLocation:	/Game/Widgets/W_TelemetryDialogue.W_TelemetryDialogue_C:WidgetTree.TextBlock_63.Text
@@ -2104,7 +2127,8 @@ msgstr "Nie dzięki."
 msgctxt ",D572E1294E79B0AC60889891B42DB9E7"
 msgid "Activate cmOS\r\n"
 "Go to Settings to activate cmOS."
-msgstr ""
+msgstr "Aktywuj system cmOS\r\n"
+"Przejdź do Ustawień, aby aktywować system cmOS."
 
 #. Key:	D652CB3446A3CF36EC224999F8BAA722
 #. SourceLocation:	/Game/Widgets/cmOS/W_CamBoot.W_CamBoot_C:ExecuteUbergraph_W_CamBoot [Script Bytecode]
@@ -2118,7 +2142,7 @@ msgstr "Sprawdzanie urządzeń..."
 #: /Game/Widgets/Warnings/W_NightlyLocked.W_NightlyLocked_C:WidgetTree.TextBlock_0.Text
 msgctxt ",D6FCF3294C4A0D5E7E4B59BA46E9E93F"
 msgid "Thank you for testing, consider the following"
-msgstr ""
+msgstr "Dziękujemy za testy! Weź pod uwagę poniższe uwagi:"
 
 #. Key:	D838B17544EDA990F630F79AB65B27D4
 #. SourceLocation:	/Game/Widgets/W_Graphic_Menu/W_GraphicMenu.W_GraphicMenu_C:WidgetTree.TextBlock_5.Text
@@ -2139,7 +2163,7 @@ msgstr "Rozmycie Ruchu"
 #: /Game/Widgets/W_CrosshairHint.W_CrosshairHint_C:Get_keycardshit_Text_0 [Script Bytecode]
 msgctxt ",D97DA7634ED0B904EDE3C7BF1CC77E1D"
 msgid "[Now let me find the Security Room for it, if I haven't walked past it already.]"
-msgstr ""
+msgstr "[Dobra teraz czas znaleźć pokój ochronny, chyba że już go przeoczyłem]"
 
 #. Key:	D9CE7CDB472FCCCA4B87DE9C87C05978
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(0).Subtitles.Text
@@ -2153,21 +2177,21 @@ msgstr "Masz"
 #: /Game/Widgets/Multiplayer/W_JoinSession.W_JoinSession_C:WidgetTree.TextBlock_46.Text
 msgctxt ",DD26AED649779CC50B49C5B58A0558BB"
 msgid "create LAN"
-msgstr ""
+msgstr "Stwórz LAN"
 
 #. Key:	DD76F759490FD98E5ABD1A8228B64E4C
 #. SourceLocation:	/Game/Widgets/Animations/W_LVRunAnim.W_LVRunAnim_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/Animations/W_LVRunAnim.W_LVRunAnim_C:WidgetTree.TextBlock_1.Text
 msgctxt ",DD76F759490FD98E5ABD1A8228B64E4C"
 msgid "RUN!"
-msgstr ""
+msgstr "UCIEKAJ!"
 
 #. Key:	DE18C0B741AD973F0A0168B1F9520CDC
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:Parse Steam Profile Name [Script Bytecode]
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:Parse Steam Profile Name [Script Bytecode]
 msgctxt ",DE18C0B741AD973F0A0168B1F9520CDC"
 msgid "Playing as {0}"
-msgstr ""
+msgstr "Grasz jako {0}"
 
 #. Key:	DE8A51A84BF234B25D1D5A956ECC96B0
 #. SourceLocation:	/Game/Widgets/Settings/W_AudioSettings.W_AudioSettings_C:WidgetTree.TextBlock_2.Text
@@ -2181,14 +2205,14 @@ msgstr "Muzyka w menu głównym"
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 msgctxt ",DE8B66684A058CF30D2ED9B326F9818E"
 msgid "\"NOOOO WHY ISN'T THIS GAME REALISTIC?!\""
-msgstr ""
+msgstr "\"NIE CZEMU TA GRA NIE JEST REALISTYCZNA\""
 
 #. Key:	DFD730DF45E662B2612CFF8E87655847
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(29).Subtitles.Text
 #: /Game/Audio/jake_lele2.jake_lele2.Subtitles(29).Subtitles.Text
 msgctxt ",DFD730DF45E662B2612CFF8E87655847"
 msgid "-could slow down our workflow substantially, and we don't want that to happen now, do we?"
-msgstr ""
+msgstr "Mogłoby to znacznie spowolnić naszą pracę, a chyba tego nie chcemy, prawda?"
 
 #. Key:	DFF055A040C6D28C279839A46D8C0035
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(18).Subtitles.Text
@@ -2202,14 +2226,14 @@ msgstr "Ekrany migają, a na moim komputerze jakimś cudem poprzestawiał się p
 #: /Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:ExecuteUbergraph_PauseMenuWidget [Script Bytecode]
 msgctxt ",DFFB4F734FA4835D102B11803100B178"
 msgid "Debug Mode"
-msgstr ""
+msgstr "Tryb debugowania"
 
 #. Key:	DFFE912F4CA672AF13ADB1B1EFF47CA7
 #. SourceLocation:	/Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:WidgetTree.wip_text.Text
 #: /Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:WidgetTree.wip_text.Text
 msgctxt ",DFFE912F4CA672AF13ADB1B1EFF47CA7"
 msgid "Work in progress // Coming soon..."
-msgstr ""
+msgstr "W czasie rozwoju // niedługo dostepne..."
 
 #. Key:	E027143146C22EF17CE6A3A549A6A366
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(4).Subtitles.Text
@@ -2223,14 +2247,14 @@ msgstr "Wiadomość pierwsza."
 #: /Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock_132.Text
 msgctxt ",E141D0134AE27B0788183D9955EDEA65"
 msgid "Yeah, about that..."
-msgstr ""
+msgstr "Tak, jeśli chodzi o to..."
 
 #. Key:	E16A0B814454E3D6B0014DA5BC6C73A8
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:ExecuteUbergraph_W_ConfirmLeave [Script Bytecode]
 #: /Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:ExecuteUbergraph_W_ConfirmLeave [Script Bytecode]
 msgctxt ",E16A0B814454E3D6B0014DA5BC6C73A8"
 msgid "FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU FUCK YOU "
-msgstr ""
+msgstr "PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ PIERDOL SIĘ "
 
 #. Key:	E18F82134B6517874DE03CA632AFBC9C
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:ExecuteUbergraph_W_MPMenu [Script Bytecode]
@@ -2240,49 +2264,52 @@ msgid "Your Budget Backrooms installation is outdated. Check your Steam client f
 "\r\n"
 "Latest version: v0.{0}\r\n"
 "Currently installed version: v0.{1}"
-msgstr ""
+msgstr "Masz nieaktualną wersję Budget Backrooms. Sprawdź na Steamie aktualizacje gry lub wybranej gałęzi.\r\n"
+"\r\n"
+"Najnowsza wersja: v0.{0}\r\n"
+"Zainstalowana wersja: v0.{1}"
 
 #. Key:	E4F9AC6E432644862F8BD59A3F65CF36
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_123.Text
 #: /Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_123.Text
 msgctxt ",E4F9AC6E432644862F8BD59A3F65CF36"
 msgid "Movement"
-msgstr ""
+msgstr "Ruch"
 
 #. Key:	E5A2E135440927DD63E86A901C23C014
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.W_RebindEntry_3.ActionLabel
 #: /Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.W_RebindEntry_3.ActionLabel
 msgctxt ",E5A2E135440927DD63E86A901C23C014"
 msgid "Zoom"
-msgstr ""
+msgstr "Powiększenie"
 
 #. Key:	E6601E154D8C507FD08F22B0ED7E3BD1
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:WidgetTree.status.Text
 #: /Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:WidgetTree.status.Text
 msgctxt ",E6601E154D8C507FD08F22B0ED7E3BD1"
 msgid "Establishing connection with Steam..."
-msgstr ""
+msgstr "Łączenie sie ze Steam..."
 
 #. Key:	E98CC95C4741BD618971C5ACD6D3E040
 #. SourceLocation:	/Game/Widgets/W_Respawn/W_Respawn.W_Respawn_C:WidgetTree.TextBlock_0.Text
 #: /Game/Widgets/W_Respawn/W_Respawn.W_Respawn_C:WidgetTree.TextBlock_0.Text
 msgctxt ",E98CC95C4741BD618971C5ACD6D3E040"
 msgid "Go to main menu"
-msgstr ""
+msgstr "Przejdź do menu głównego"
 
 #. Key:	E9B44446403E3832383251AD698137D2
 #. SourceLocation:	/Game/Audio/error.error.Subtitles(0).Subtitles.Text
 #: /Game/Audio/error.error.Subtitles(0).Subtitles.Text
 msgctxt ",E9B44446403E3832383251AD698137D2"
 msgid "[failed]"
-msgstr ""
+msgstr "[nieudane]"
 
 #. Key:	EAB1947D4F421E724F4998AD0F148967
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnLost.W_ConnLost_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/W_Errors/W_ConnLost.W_ConnLost_C:WidgetTree.TextBlock_63.Text
 msgctxt ",EAB1947D4F421E724F4998AD0F148967"
 msgid "FIX YOUR GOD DAMN NETWORKING!!!"
-msgstr ""
+msgstr "Naprawcie wreszcie to jebane połączenie!!!"
 
 #. Key:	EAF0B06E4CEE369FD569A4BA3D7585AE
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(2).Subtitles.Text
@@ -2296,21 +2323,21 @@ msgstr "nową wiadomość."
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:ExecuteUbergraph_W_Badges [Script Bytecode]
 msgctxt ",EB636D834604BAFA840D98ACACFDD861"
 msgid "Developer"
-msgstr ""
+msgstr "Developer"
 
 #. Key:	EBA2280649DE145149C473A155CB5DCA
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ConnTravErr.W_ConnTravErr_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/W_Errors/W_ConnTravErr.W_ConnTravErr_C:WidgetTree.TextBlock_63.Text
 msgctxt ",EBA2280649DE145149C473A155CB5DCA"
 msgid "fucking hell"
-msgstr ""
+msgstr "Kurwa mać"
 
 #. Key:	EC1EEF89400FD7017791B9A576C40873
 #. SourceLocation:	/Game/Widgets/Animations/W_LowFPSWarn.W_LowFPSWarn_C:WidgetTree.TextBlock_7.Text
 #: /Game/Widgets/Animations/W_LowFPSWarn.W_LowFPSWarn_C:WidgetTree.TextBlock_7.Text
 msgctxt ",EC1EEF89400FD7017791B9A576C40873"
 msgid "Slow Performance"
-msgstr ""
+msgstr "Wolna wydajność"
 
 #. Key:	ED4912F443969BC63B8E05A1BB01BBEE
 #. SourceLocation:	/Game/Widgets/W_SprintOff/W_DisabledSprint.W_DisabledSprint_C:WidgetTree.TextBlock_0.Text
@@ -2318,7 +2345,8 @@ msgstr ""
 msgctxt ",ED4912F443969BC63B8E05A1BB01BBEE"
 msgid "Sprinting is disabled\r\n"
 "here."
-msgstr ""
+msgstr "Bieganie jest wyłączone\r\n"
+"tutaj."
 
 #. Key:	EDB08C4A48EB7724169598971ACC5681
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(15).Subtitles.Text
@@ -2333,7 +2361,8 @@ msgstr "\"Dostaliśmy ostatnio parę zgłoszeń, że niektórym osobom\""
 msgctxt ",EE5F29BF4EBC230821B511A0D7089D30"
 msgid "After resetting,\r\n"
 "the game will reload."
-msgstr ""
+msgstr "Po zresetowaniu\r\n"
+"gra zostanie wczytana na nowo."
 
 #. Key:	EF4C37954E647F6D6485A995B9000AAF
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(2).Subtitles.Text
@@ -2361,49 +2390,49 @@ msgstr "Wiadomość pierwsza:"
 #: /Game/Widgets/W_MainMenu/W_MainMenu.W_MainMenu_C:Set MOTD [Script Bytecode]
 msgctxt ",F0F63BD748BD3587FB40F389170125B3"
 msgid "Happy New Year!!!"
-msgstr ""
+msgstr "Szczęśliwego nowego roku!!!"
 
 #. Key:	F137827D4342A4959483FCBCC350B9DE
 #. SourceLocation:	/Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:ExecuteUbergraph_W_PowerWarn [Script Bytecode]
 #: /Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:ExecuteUbergraph_W_PowerWarn [Script Bytecode]
 msgctxt ",F137827D4342A4959483FCBCC350B9DE"
 msgid "Yeah, this doesn't look so safe..."
-msgstr ""
+msgstr "To nie wygląda super bezpiecznie..."
 
 #. Key:	F176A1D54448B2EBBBC718BD3C942C3C
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_82.Text
 #: /Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock_82.Text
 msgctxt ",F176A1D54448B2EBBBC718BD3C942C3C"
 msgid "reset"
-msgstr ""
+msgstr "reset"
 
 #. Key:	F1F021994A137C5A23E7B1BEF926B6FD
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:ExecuteUbergraph_W_GMSelect [Script Bytecode]
 #: /Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:ExecuteUbergraph_W_GMSelect [Script Bytecode]
 msgctxt ",F1F021994A137C5A23E7B1BEF926B6FD"
 msgid "Locked"
-msgstr ""
+msgstr "Zablokowane"
 
 #. Key:	F295717741467DA02764AB867E6B814B
 #. SourceLocation:	/Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 #: /Game/Widgets/Warnings/W_Disclaimer.W_Disclaimer_C:Get_tip_Text_0 [Script Bytecode]
 msgctxt ",F295717741467DA02764AB867E6B814B"
 msgid "This game is open-source, and you can contribute right away!"
-msgstr ""
+msgstr "Gra jest open-source możesz pomóc w jej rozwoju już teraz."
 
 #. Key:	F3B36254424B8D6715CF0BBCC3F237DB
 #. SourceLocation:	/Game/Widgets/Warnings/W_ExperLevel.W_ExperLevel_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/Warnings/W_ExperLevel.W_ExperLevel_C:WidgetTree.TextBlock_63.Text
 msgctxt ",F3B36254424B8D6715CF0BBCC3F237DB"
 msgid "I'd rather wait"
-msgstr ""
+msgstr "Wolałabym poczeka"
 
 #. Key:	F3BF734D4A5C25E80BE9589F30998527
 #. SourceLocation:	/Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock.Text
 #: /Game/Widgets/W_RebindKeys/W_RebindKeys.W_RebindKeys_C:WidgetTree.TextBlock.Text
 msgctxt ",F3BF734D4A5C25E80BE9589F30998527"
 msgid "Interactions"
-msgstr ""
+msgstr "Interakcje"
 
 #. Key:	F4267D64462BBD64FC6F4EAD3784F0A7
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(11).Subtitles.Text
@@ -2431,35 +2460,35 @@ msgstr "Brak kolejnych wiadomości."
 #: /Game/Widgets/Multiplayer/W_Badges.W_Badges_C:WidgetTree.kofi.ToolTipText
 msgctxt ",F5B9B92441455482E5C3F0BF57A40FFA"
 msgid "Ko-Fi Donator"
-msgstr ""
+msgstr "Ko-Fi Donator"
 
 #. Key:	F758D4064FBFF4E24AE5BA90DF82DCEB
 #. SourceLocation:	/Game/Widgets/W_TelemetryDialogue.W_TelemetryDialogue_C:WidgetTree.TextBlock_3.Text
 #: /Game/Widgets/W_TelemetryDialogue.W_TelemetryDialogue_C:WidgetTree.TextBlock_3.Text
 msgctxt ",F758D4064FBFF4E24AE5BA90DF82DCEB"
 msgid "You can opt-out / opt-in at any time in the Settings."
-msgstr ""
+msgstr "W każdej chwili możesz zrezygnować z tej opcji lub ponownie ją włączyć w ustawieniach."
 
 #. Key:	F7AA6C614B57DB81F1DDA39BE40687A9
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:ExecuteUbergraph_W_MPInit [Script Bytecode]
 #: /Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:ExecuteUbergraph_W_MPInit [Script Bytecode]
 msgctxt ",F7AA6C614B57DB81F1DDA39BE40687A9"
 msgid "Couldn't get Steam profile information. Returning to Main Menu..."
-msgstr ""
+msgstr "Nie udało się uzyskać informacji o profilu Steam. Probuję ponownie..."
 
 #. Key:	F804923B4DB5303B0F60E5A856CD204C
 #. SourceLocation:	/Game/Widgets/W_Saves/W_SaveWipe.W_SaveWipe_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/W_Saves/W_SaveWipe.W_SaveWipe_C:WidgetTree.TextBlock_63.Text
 msgctxt ",F804923B4DB5303B0F60E5A856CD204C"
 msgid "Cancel"
-msgstr ""
+msgstr "Anuluj"
 
 #. Key:	F80D901F427C81C4CF268EBD49A5099B
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock_63.Text
 msgctxt ",F80D901F427C81C4CF268EBD49A5099B"
 msgid "No thanks"
-msgstr ""
+msgstr "Nie dzięki"
 
 #. Key:	F850B59D49C11521BEB658983BB4971C
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(22).Subtitles.Text
@@ -2487,28 +2516,28 @@ msgstr "Za każdym razem jak tam idę, to spodziewam się, że na twarz wyskoczy
 #: /Game/Widgets/W_LevelSelector/W_LevelSelector.W_LevelSelector_C:WidgetTree.TextBlock_8.Text
 msgctxt ",FB8502B34F66BE631A96BEAE92260AB3"
 msgid "Level 3"
-msgstr ""
+msgstr "Level 3"
 
 #. Key:	FC12A09345F8A4AAF7DD0E861BC169BB
 #. SourceLocation:	/Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:WidgetTree.Text.Text
 #: /Game/Widgets/Warnings/W_PowerWarn.W_PowerWarn_C:WidgetTree.Text.Text
 msgctxt ",FC12A09345F8A4AAF7DD0E861BC169BB"
 msgid "I should restore the power first."
-msgstr ""
+msgstr "Najpierw powinienem przywrócić zasilanie."
 
 #. Key:	FD6D06314781CCEB182DF397B2461FDF
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:ExecuteUbergraph_W_MPInit [Script Bytecode]
 #: /Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:ExecuteUbergraph_W_MPInit [Script Bytecode]
 msgctxt ",FD6D06314781CCEB182DF397B2461FDF"
 msgid "Logging in as {1}"
-msgstr ""
+msgstr "Logowanie jako {1}"
 
 #. Key:	FDE2666C4D672A71A20B8E89414376CB
 #. SourceLocation:	/Game/Widgets/W_Errors/W_ClientBadver.W_ClientBadVer_C:WidgetTree.TextBlock_132.Text
 #: /Game/Widgets/W_Errors/W_ClientBadver.W_ClientBadVer_C:WidgetTree.TextBlock_132.Text
 msgctxt ",FDE2666C4D672A71A20B8E89414376CB"
 msgid "Outdated Client"
-msgstr ""
+msgstr "Nieaktualny Klient"
 
 #. Key:	FDE6039F45F0386D036A64BAF0610EE5
 #. SourceLocation:	/Game/Audio/jake_lele.jake_lele.Subtitles(6).Subtitles.Text
@@ -2522,14 +2551,14 @@ msgstr "\"Hej, yyy, mówi Jake z działu IT. Żebyś nie był zdziwiony:\""
 #: /Game/Widgets/Settings/W_Settings_Saved.W_Settings_Saved_C:WidgetTree.TextBlock_0.Text
 msgctxt ",FF3BB15F42529D8EBBEB79B0A77DFAEA"
 msgid "Graphic settings saved!"
-msgstr ""
+msgstr "Ustawienie grafiki zapisane!"
 
 #. Key:	FF6DBE79492B600645EB2EBDE736A6DF
 #. SourceLocation:	/Game/Widgets/W_Saves/W_SaveMigrationNew.W_SaveMigrationNew_C:WidgetTree.TextBlock_132.Text
 #: /Game/Widgets/W_Saves/W_SaveMigrationNew.W_SaveMigrationNew_C:WidgetTree.TextBlock_132.Text
 msgctxt ",FF6DBE79492B600645EB2EBDE736A6DF"
 msgid "Savedata Migration"
-msgstr ""
+msgstr "Migracja zapisów gry"
 
 #. Key:	FFFFE92A42D0732790FB13A5A7E752EF
 #. SourceLocation:	/Game/Audio/jake_lele2.jake_lele2.Subtitles(17).Subtitles.Text
@@ -2543,7 +2572,7 @@ msgstr "Po drugie, to od ostatniej aktualizacji dostajemy zgłoszenia, że kompu
 #: /Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_0.Text
 msgctxt "Game,02ED8B414F72956E478E5F837A952E5C"
 msgid "Gamemodes"
-msgstr ""
+msgstr "Tryby gry"
 
 #. Key:	03EDA3DD4B9F6D070C0A4B9FD328A778
 #. SourceLocation:	/Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:WidgetTree.TextBlock_0.Text
@@ -2551,77 +2580,77 @@ msgstr ""
 msgctxt "Game,03EDA3DD4B9F6D070C0A4B9FD328A778"
 msgid "Screw you,\r\n"
 "next page please!"
-msgstr ""
+msgstr "Spierdalaj, dawaj następną stronę!"
 
 #. Key:	0403F8384DD243BA5DFA23A34DF7291E
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:WidgetTree.TextBlock_63.Text
 #: /Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:WidgetTree.TextBlock_63.Text
 msgctxt "Game,0403F8384DD243BA5DFA23A34DF7291E"
 msgid "Yes"
-msgstr ""
+msgstr "Tak"
 
 #. Key:	0654F931446D23D278D621B308E0B793
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.TextBlock_85.Text
 #: /Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.TextBlock_85.Text
 msgctxt "Game,0654F931446D23D278D621B308E0B793"
 msgid "Current level is marked as developer asset, meaning that what you see is NOT meant for consumer use."
-msgstr ""
+msgstr "Obecny poziom jest oznaczony jako deweloperski, co oznacza, że to, co widzisz, nie jest przeznaczone dla graczy."
 
 #. Key:	0939CC9A41B05D74ECDAF89A20A5D805
 #. SourceLocation:	/Game/Widgets/W_Banner.W_Banner_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/W_Banner.W_Banner_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,0939CC9A41B05D74ECDAF89A20A5D805"
 msgid "Work in progress; Some stuff may be broken, some stuff may work."
-msgstr ""
+msgstr "Prace w toku; niektóre rzeczy mogą działać a inne nie."
 
 #. Key:	0AD67C534C035798769D67BB032E04AF
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_8.Text
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_8.Text
 msgctxt "Game,0AD67C534C035798769D67BB032E04AF"
 msgid "Singleplayer"
-msgstr ""
+msgstr "Tryb jednoosobowy"
 
 #. Key:	0B43218A46B8D314BD98588656340D03
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_12.Text
 #: /Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_12.Text
 msgctxt "Game,0B43218A46B8D314BD98588656340D03"
 msgid "Mute Music"
-msgstr ""
+msgstr "Wycisz Muzykę"
 
 #. Key:	11ACA0D04530BCA72C3768B9C083A316
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.TextBlock_2.Text
 #: /Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.TextBlock_2.Text
 msgctxt "Game,11ACA0D04530BCA72C3768B9C083A316"
 msgid "Resume"
-msgstr ""
+msgstr "Wznów"
 
 #. Key:	13BBB4A94D31711682888093EBD5364D
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.exit_text.Text
 #: /Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.exit_text.Text
 msgctxt "Game,13BBB4A94D31711682888093EBD5364D"
 msgid "Quit to main menu"
-msgstr ""
+msgstr "Przejdź do menu głównego"
 
 #. Key:	155F7E6C488B71EF11190F9715134915
 #. SourceLocation:	/Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_0.Text
 #: /Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_0.Text
 msgctxt "Game,155F7E6C488B71EF11190F9715134915"
 msgid "Loading..."
-msgstr ""
+msgstr "Ładowanie..."
 
 #. Key:	16F720914E205A36BACEDFBFFF7923B2
 #. SourceLocation:	/Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,16F720914E205A36BACEDFBFFF7923B2"
 msgid "Hold V to look behind you."
-msgstr ""
+msgstr "Przytrzymaj V żeby patrzeć za siebie"
 
 #. Key:	18E514F044D4715BA8EBFFB6ED251459
 #. SourceLocation:	/Game/Widgets/W_Prohibited/W_LockedMemerooms.W_LockedMemerooms_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/W_Prohibited/W_LockedMemerooms.W_LockedMemerooms_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,18E514F044D4715BA8EBFFB6ED251459"
 msgid "Fuck you David"
-msgstr ""
+msgstr "Pierdol się Dawid"
 
 #. Key:	1ECA116643D504C48C56D4903CA1567D
 #. SourceLocation:	/Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_8.Text
@@ -2638,14 +2667,17 @@ msgid "Well.. I guess that's it for now.\r\n"
 "You've reached the end of this version, feel free to explore more, quit, or do whatever you want.\r\n"
 "\r\n"
 "Thank you for playing the game, and perhaps fill out that survey form because apparently, your opinion matters."
-msgstr ""
+msgstr "Cóż... na razie to chyba wszystko.\r\n"
+"Dotarłeś do końca tej wersji gry. Możesz swobodnie eksplorować dalej, wyjść z gry albo robić, co tylko chcesz.\r\n"
+"\r\n"
+"Dziękuję za zagranie w tę grę! Możesz też wypełnić ankietę, bo podobno Twoja opinia ma znaczenie."
 
 #. Key:	2A1B5DED49C6C258E7F3AC81A0B422F1
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_9.Text
 #: /Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_9.Text
 msgctxt "Game,2A1B5DED49C6C258E7F3AC81A0B422F1"
 msgid "Classic"
-msgstr ""
+msgstr "Klasyczny"
 
 #. Key:	2A92293E4560C3EE6AD404AB625FAA4E
 #. SourceLocation:	/Game/Widgets/W_MapFinished/W_FinishMap_Alpha.W_FinishMap_Alpha_C:WidgetTree.TextBlock_3.Text
@@ -2653,28 +2685,29 @@ msgstr ""
 msgctxt "Game,2A92293E4560C3EE6AD404AB625FAA4E"
 msgid "Restart\r\n"
 "level"
-msgstr ""
+msgstr "Zresetuj\r\n"
+"Poziom"
 
 #. Key:	2ADBE2A342395C576AAA349214958440
 #. SourceLocation:	/Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_2.Text
 #: /Game/Widgets/Animations/FadeOut.FadeOut_C:WidgetTree.TextBlock_2.Text
 msgctxt "Game,2ADBE2A342395C576AAA349214958440"
 msgid "Press F to turn on your flashlight"
-msgstr ""
+msgstr "Kliknij F, żeby włączyćlatarkę"
 
 #. Key:	2B4B6E584CE52C960934C99609E07362
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,2B4B6E584CE52C960934C99609E07362"
 msgid "No"
-msgstr ""
+msgstr "Nie"
 
 #. Key:	2DBEBE9742B8C6B7219AC998615667F3
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_5.Text
 #: /Game/Widgets/Multiplayer/W_MPMenu.W_MPMenu_C:WidgetTree.TextBlock_5.Text
 msgctxt "Game,2DBEBE9742B8C6B7219AC998615667F3"
 msgid "FAQ"
-msgstr ""
+msgstr "FAQ"
 
 #. Key:	3143F271489310E79B1B6FB73A685A98
 #. SourceLocation:	/Game/Widgets/Animations/FadeIn_Edited.FadeIn_Edited_C:WidgetTree.TextBlock_2.Text
@@ -2682,28 +2715,29 @@ msgstr ""
 msgctxt "Game,3143F271489310E79B1B6FB73A685A98"
 msgid "Press F to turn on\r\n"
 "your flashlight"
-msgstr ""
+msgstr "Kliknij F, żeby włączyć\r\n"
+"latarkę"
 
 #. Key:	3E949C5E491BA028AAC881ADBA81C6FF
 #. SourceLocation:	/Game/Widgets/Animations/FadeIn.FadeIn_C:WidgetTree.TextBlock_2.Text
 #: /Game/Widgets/Animations/FadeIn.FadeIn_C:WidgetTree.TextBlock_2.Text
 msgctxt "Game,3E949C5E491BA028AAC881ADBA81C6FF"
 msgid "Press F to turn on your flashlight"
-msgstr ""
+msgstr "Kliknij F, żeby włączyć latarkę"
 
 #. Key:	46EAC7E347E087B36E30A8B2E18E5F74
 #. SourceLocation:	/Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,46EAC7E347E087B36E30A8B2E18E5F74"
 msgid "Looks like you're done here. Would you like to contribute to the game & answer to a 5-minute survey? Come on, it's not gonna hurt, be honest as possible if you want :)"
-msgstr ""
+msgstr "Wygląda na to, że to już wszystko. Chcesz pomóc w rozwoju gry i wypełnić 5-minutową ankietę? No dalej, to przecież nie boli! Odpowiadaj jak najszczerzej, jeśli masz ochotę :)"
 
 #. Key:	4A7E3B4543B1E90E0F55B7B8C9EF6864
 #. SourceLocation:	/Game/Widgets/Animations/FadeIn.FadeIn_C:WidgetTree.TextBlock_1.Text
 #: /Game/Widgets/Animations/FadeIn.FadeIn_C:WidgetTree.TextBlock_1.Text
 msgctxt "Game,4A7E3B4543B1E90E0F55B7B8C9EF6864"
 msgid "Hold V to look behind you."
-msgstr ""
+msgstr "Przytrzymaj V żeby patrzeć za siebie"
 
 #. Key:	4C8AA8F349D731711BF25ABAB9A3F1AB
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_8.Text
@@ -2716,7 +2750,13 @@ msgid "'Unused Levels' are a part of this game's big ass size. Here you find a l
 "Levels may restart the game at unexpected times, have patience.\r\n"
 "\r\n"
 "Note: Discord RPC *may* not be visible because I'm too lazy or I didn't want to add it into the level"
-msgstr ""
+msgstr "Nieukończone poziomy stanowią część tego, dlaczego gra zajmuje tak cholernie dużo miejsca. Znajdziesz tu listę grywalnych, nieużywanych poziomów, które nie trafiły do trybu klasycznego ani do żadnego innego trybu gry. Znajdują się tu również rzeczy dla deweloperów, jeśli jesteś zbyt leniwy, żeby korzystać z konsoli w grze.\r\n"
+"\r\n"
+"Lista może się zmieniać :)\r\n"
+"\r\n"
+"Poziomy mogą w nieoczekiwanych momentach restartować grę, więc uzbrój się w cierpliwość.\r\n"
+"\r\n"
+"Uwaga: Discord RPC może nie być widoczne, bo jestem zbyt leniwy albo nie chciało mi się dodawać go do danego poziomu."
 
 #. Key:	51F2AD76410263E048696CA2B46E768B
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_MPInit.W_MPInit_C:WidgetTree.TextBlock_1.Text
@@ -2932,7 +2972,7 @@ msgstr "Umarłeś"
 #: /Game/Widgets/W_MapFinished/W_OptionalSurvey.W_OptionalSurvey_C:WidgetTree.TextBlock_3.Text
 msgctxt "Game,BF69D65743CE7FF7D0C1B08FDAF564BB"
 msgid "Yes sir!"
-msgstr ""
+msgstr "Tak jest!"
 
 #. Key:	C032988B4159487CF0E5F8A075B843FA
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/PauseMenuWidget.PauseMenuWidget_C:WidgetTree.TextBlock.Text
@@ -3006,12 +3046,14 @@ msgctxt "Game,F64B0AE84B3F7AE51702F4BD80D1622B"
 msgid "I just caught you in 4K trying to bypass The Memerooms, I don't want to be mean to you but you have to play how it was intended.\r\n"
 "\r\n"
 "Looks like your save says you didn't finish the Classic Gamemode yet. Please come back when you finish the game at least once! (Classic Gamemode)"
-msgstr ""
+msgstr "Właśnie złapałem cię w 4K próbującego na obejściu Memerooms nie chce być nie miły, ale musisz grać tak, jak to zostało zamierzone.\r\n"
+"\r\n"
+"Wygląda na to, że twoim zapisie gry jeszcze nie ukończyłeś klasycznego trybu gry. Proszę wróć, kiedy ukończyć grę chociaż jeden raz ( klasycznego trybu gry)"
 
 #. Key:	FE1B6E874FA303D513285488670CD5A2
 #. SourceLocation:	/Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_7.Text
 #: /Game/Widgets/W_GMSelect/W_GMSelect.W_GMSelect_C:WidgetTree.TextBlock_7.Text
 msgctxt "Game,FE1B6E874FA303D513285488670CD5A2"
 msgid "Unused Levels"
-msgstr ""
+msgstr "Nie używane poziomy"
 

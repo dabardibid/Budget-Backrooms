@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: budget-backrooms\n"
 "POT-Creation-Date: 2026-10-18 21:07\n"
-"PO-Revision-Date: 2026-11-28 01:33\n"
+"PO-Revision-Date: 2026-12-21 09:33\n"
 "Language-Team: German\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -173,7 +173,7 @@ msgstr "Die Leistung des Spiels ist langsam. Passen Sie zur Verbesserung die gra
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_1.Text
 msgctxt ",1116724D44253BA23F575586773C02A3"
 msgid "Ignore integrated GPU warning at startup."
-msgstr ""
+msgstr "Die Warnung der integrierten GPU beim Start ignorieren."
 
 #. Key:	11725C93458C388566C2158F453178A4
 #. SourceLocation:	/Game/Widgets/W_LoadingScreen/W_Memerooms_Loading.W_Memerooms_Loading_C:WidgetTree.small_text.Text
@@ -370,7 +370,7 @@ msgstr "Möchtest du teilnehmen?"
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_3.Text
 msgctxt ",24783675495A29482773CA8614B460EA"
 msgid "View Bobbing Intensity"
-msgstr "Kamera-Wackeln Stärke"
+msgstr "Gehbewegungsintensität"
 
 #. Key:	25FD63FB480627D2A7454C826FC83F4E
 #. SourceLocation:	/Game/Widgets/Warnings/W_NightlyWarn.W_NightlyWarn_C:WidgetTree.desc.Text
@@ -657,7 +657,14 @@ msgid "Budget Backrooms is now able to collect anonymized telemetry data of your
 "A new session token is generated when this option is enabled and at game startup.\r\n"
 "\r\n"
 "For any concerns or questions, contact me at dabardev@dabar.dev or dabardibid@proton.me"
-msgstr ""
+msgstr "Budget Backrooms kann jetzt anonymisierte Telemetriedaten deiner Spielposition in den erkundeten Leveln erfassen. Diese Daten werden genutzt, um eine Heatmap der am häufigsten begangenen Bereiche oder Wege der Karte zu erstellen. \r\n"
+"\r\n"
+"Was das Spiel sendet:\r\n"
+"- Deine SteamID zur Generierung eines gehashten Sitzungs-Tokens. Deine SteamID wird NIRGENDWO gespeichert. Das Sitzungs-Token lässt sich nicht zu dir zurückverfolgen, sodass du anhand der gesendeten Positionen nicht identifiziert werden \\r kannst Deine Position in der Spielwelt wird alle 60 \\r Sekunden erfasst und gesendet. \n"
+"\r\n"
+"Ein neues Sitzungs-Token wird generiert, sobald diese Option aktiviert wird und bei jedem Spielstart. \r\n"
+"\r\n"
+"Bei Fragen oder Bedenken erreichst du mich unter dabardev@dabar.dev oder dabardibid@proton.me"
 
 #. Key:	4162F7AF43EB38C10CDA7F95FF187490
 #. SourceLocation:	/Game/Audio/dave_2.dave_2.Subtitles(9).Subtitles.Text
@@ -902,7 +909,7 @@ msgstr "Level 4"
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:Slider Val [Script Bytecode]
 msgctxt ",5D7E0E444BBC9C78C75D978AFF6E0F60"
 msgid "2,5 (Default)"
-msgstr "2,5 (standard)"
+msgstr "2,5 (Standard)"
 
 #. Key:	5E4CE86947F5CC412156D5A61442541A
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_UnstableMP.W_UnstableMP_C:WidgetTree.TextBlock_1.Text
@@ -1740,7 +1747,7 @@ msgstr "Beginnen"
 #: /Game/Widgets/Settings/W_AudioSettings.W_AudioSettings_C:WidgetTree.TextBlock_1.Text
 msgctxt ",BAA183744E4C0D1CDAF4EA8AA9755352"
 msgid "Work in progress; Some stuff may be broken, some stuff may work."
-msgstr "In Arbeit; Manche Dinge sind möglicherweise kaputt, andere funktionieren möglicherweise."
+msgstr "In Arbeit: Einiges funktioniert möglicherweise noch nicht, anderes schon."
 
 #. Key:	BB8BB19C4EC70484043FEEB29F5673AF
 #. SourceLocation:	/Game/Widgets/Multiplayer/W_JoinSession.W_JoinSession_C:WidgetTree.TextBlock_235.Text
@@ -1782,7 +1789,7 @@ msgstr "Trete einem Spiel teil"
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_6.Text
 msgctxt ",BCCA07FA4AFECB20673F7380025B5AED"
 msgid "Skip Disclaimer screen"
-msgstr "Rechtlichen Hinweis ausblenden"
+msgstr "Warnung ausblenden"
 
 #. Key:	BCEA7DCC4F92FF08105115B93B36C548
 #. SourceLocation:	/Game/Widgets/Settings/W_Settings_Selection.W_Settings_Selection_C:WidgetTree.TextBlock_0.Text
@@ -1980,7 +1987,7 @@ msgstr "Mithilfe der raffinierten Vernetzung von Budget Backrooms können Sie je
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_9.Text
 msgctxt ",C8FDFB4E47929EB174675D8F9623C62E"
 msgid "Heatmap Telemetry Opt-in"
-msgstr ""
+msgstr "Heatmap-Telemetrie – Einwilligung"
 
 #. Key:	CA1F132B41B4C69B739112B6E56BEF96
 #. SourceLocation:	/Game/Widgets/W_Graphic_Menu/W_HDRMenu.W_HDRMenu_C:WidgetTree.TextBlock_0.Text
@@ -2941,7 +2948,7 @@ msgstr "Du bist Gestorben"
 #: /Game/Widgets/Settings/W_GeneralSettings.W_GeneralSettings_C:WidgetTree.TextBlock_0.Text
 msgctxt "Game,B1DD77C547FB9435B0A9D6BEDD089D2E"
 msgid "Miscellaneous Settings"
-msgstr "Verschiedene Einstellungen"
+msgstr "Sonstige Einstellungen"
 
 #. Key:	B3A739A7412BD37C491490ADBC9334F8
 #. SourceLocation:	/Game/Widgets/W_PauseMenu/W_ConfirmLeave.W_ConfirmLeave_C:WidgetTree.TextBlock_132.Text

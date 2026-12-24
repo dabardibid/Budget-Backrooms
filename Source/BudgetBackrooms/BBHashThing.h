@@ -1,3 +1,3 @@
 #pragma once
-#define PROJECT_GIT_HASH "feac04bb"
-#define PROJECT_GIT_HASH_LONG "feac04bbbb3a7f8c1cd48d5e4fa98e19416666d6"
+#define PROJECT_GIT_HASH "779a53fb"
+#define PROJECT_GIT_HASH_LONG "779a53fb16c11a4815d6430a3cba01f84e7593c9"

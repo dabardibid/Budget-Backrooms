@@ -84,6 +84,15 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Budget Steam // Custom BP Expose")
 	static void ClearSteamRichPresence();
+
+    UFUNCTION(BlueprintCallable, Category = "Budget Steam // Custom BP Expose", meta = (Keywords = "Ping Host Location Lobby ms", ToolTip = "Host: where this PC sits in Steam's network, as text. Publish it with the lobby so others can estimate their ping. Steam needs a few seconds after the first call, until then it's empty."))
+    static FString GetSteamPingLocation();
+
+    UFUNCTION(BlueprintPure, Category = "Budget Steam // Custom BP Expose", meta = (Keywords = "Ping Host Location Lobby ms", ToolTip = "Estimated ping in ms to a host, from the text their Get Steam Ping Location gave. -1 if unknown."))
+    static int32 EstimateSteamPing(const FString& HostPingLocation);
+
+    UFUNCTION(BlueprintPure, Category = "Budget Other Utils", meta = (Keywords = "MD5 Hash Password Fingerprint", ToolTip = "Turns a text into a fingerprint. The same text always gives the same one, but you can't read the text from it. For lobby passwords, not for real accounts."))
+    static FString GetTextFingerprint(const FString& Text);
     
     UFUNCTION(BlueprintCallable, Category = "Budget Steam // Custom BP Expose", meta = (Keywords = "Achievement Unlock", ToolTip = "Unlocks a Steam Achievement using its API Name set in the Steamworks backend"))
     static void UnlockSteamAchievement(const FString& AchievementID);

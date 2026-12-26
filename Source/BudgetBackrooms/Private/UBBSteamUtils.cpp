@@ -3,7 +3,9 @@
 #include "UBBSteamUtils.h"
 #include "CoreMinimal.h"
 #include "OnlineSubsystem.h"
+#include "Misc/SecureHash.h"
 #include "ThirdParty/Steamworks/Steamv151/sdk/public/steam/steam_api.h"
+#include "ThirdParty/Steamworks/Steamv151/sdk/public/steam/isteamnetworkingutils.h"
 #include "../BBHashThing.h"
 
 /*
@@ -48,6 +50,22 @@ namespace BBSteamUtilsPrivate
 
 		return SteamUserStats();
 	}
+
+	static ISteamNetworkingUtils* GetSteamNetworkingUtils()
+	{
+		if (IOnlineSubsystem::Get(FName(TEXT("STEAM"))) == nullptr)
+		{
+			return nullptr;
+		}
+
+		ISteamNetworkingUtils* Utils = SteamNetworkingUtils();
+		if (Utils != nullptr)
+		{
+			// Starts measuring in the background the first time, does nothing after that.
+			Utils->InitRelayNetworkAccess();
+		}
+		return Utils;
+	}
 }
 
 
@@ -74,6 +92,38 @@ void UBBSteamUtils::SetSteamRichPresence(const FString& Key, const FString& Valu
 	{
 		UE_LOG(LogTemp, Warning, TEXT("[BUDGET STEAM NETWORKING] Steam API failed, why??"));
 	}
+}
+
+FString UBBSteamUtils::GetSteamPingLocation()
+{
+	ISteamNetworkingUtils* Utils = BBSteamUtilsPrivate::GetSteamNetworkingUtils();
+	SteamNetworkPingLocation_t Location;
+	if (Utils == nullptr || Utils->GetLocalPingLocation(Location) < 0.0f)
+	{
+		return FString();
+	}
+
+	char Buffer[k_cchMaxSteamNetworkingPingLocationString];
+	Utils->ConvertPingLocationToString(Location, Buffer, sizeof(Buffer));
+	return FString(ANSI_TO_TCHAR(Buffer));
+}
+
+int32 UBBSteamUtils::EstimateSteamPing(const FString& HostPingLocation)
+{
+	ISteamNetworkingUtils* Utils = BBSteamUtilsPrivate::GetSteamNetworkingUtils();
+	SteamNetworkPingLocation_t Location;
+	if (Utils == nullptr || HostPingLocation.IsEmpty() || !Utils->ParsePingLocationString(TCHAR_TO_ANSI(*HostPingLocation), Location))
+	{
+		return -1;
+	}
+
+	return FMath::Max(-1, Utils->EstimatePingTimeFromLocalHost(Location));
+}
+
+FString UBBSteamUtils::GetTextFingerprint(const FString& Text)
+{
+	const FTCHARToUTF8 Utf8(*Text);
+	return FMD5::HashBytes(reinterpret_cast<const uint8*>(Utf8.Get()), Utf8.Length());
 }
 
 void UBBSteamUtils::ClearSteamRichPresence() {
